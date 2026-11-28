@@ -11,7 +11,7 @@
   - Creative Director & Web Developer @ GadflyAI, creating visual brand and overall aesthetic of AI/ML technical collective, and designing & implementing using p5js, JS, HTML, CSS, and Cargo. I worked with incredible engineers to communicate very technical projects to a more general audience. 
 
 - 🔭 I’m currently working on: a worldwide zine on creative computing and generative art, with a focus on open source, AI, and cybersecurity. 
-- 🌱 I’m currently studying: tech & policy, human-ai interactoin, and have completed a Combined Major in Computer Science and Business at the wonderful University of British Columbia.
+- 🌱 I’m currently studying: tech & policy, human-ai interaction, and have completed a Combined Major in Computer Science and Business at the wonderful University of British Columbia.
 - ⚙️ I’m looking to collaborate on: multidisciplinary projects, multimedia art, tech education, EDI, creative use of code, human-computer interaction, and human-ai interaction projects. 
 - 🤍 I’m looking for help with: bridging gaps between industry / academia, and tech / art.
 - 💬 Ask me about: web design and digital zines.
