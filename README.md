@@ -1,6 +1,6 @@
 ### Anova's Github. Welcome!
 
- I'm a Computer Science & Business graduate, technologist, and artist, focused on building creative tools to help others. In particular, I'm interested in creative computing, HCI, AI, ML, open source knowledge, and using tech to create art that resonates with diverse audiences.
+ I'm a Data Engineer at a venture debt firm, a Computer Science & Business graduate, technologist, and artist, focused on building creative tools to help others. In particular, I'm interested in creative computing, HCI, AI, ML, open source knowledge, and using tech to create art that resonates with diverse audiences.
 
 - ONGOING & PAST PROJECTS:
  - She has collaborated with the Open Source Technology Improvement Fund on a public-facing data visualization report: A Representation of OSTIF’s Role and Impact in the Open Source Security Environment (https://www.linkedin.com/in/salkimmich/overlay/1635542166446/single-media-viewer/?profileId=ACoAAAkGlGEBANF_LHtktjMvr1Hf3_MES8980-U) and OSTIF’s Annual Report (https://ostif.org/wp-content/uploads/2025/02/2024-OSTIF-Annual-Report.pdf)
