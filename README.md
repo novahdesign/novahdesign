@@ -2,6 +2,15 @@
 
  I'm a Computer Science & Business graduate, technologist, and artist, focused on building creative tools to help others. In particular, I'm interested in creative computing, HCI, AI, ML, open source knowledge, and using tech to create art that resonates with diverse audiences.
 
+- ONGOING & PAST PROJECTS:
+ - She has collaborated with the Open Source Technology Improvement Fund on a public-facing data visualization report: A Representation of OSTIF’s Role and Impact in the Open Source Security Environment (https://www.linkedin.com/in/salkimmich/overlay/1635542166446/single-media-viewer/?profileId=ACoAAAkGlGEBANF_LHtktjMvr1Hf3_MES8980-U) and OSTIF’s Annual Report (https://ostif.org/wp-content/uploads/2025/02/2024-OSTIF-Annual-Report.pdf)
+
+
+ - Additionally, she has spoken at the Linux Foundation’s OSSNA on the original cyberscape project: https://www.linkedin.com/posts/salkimmich_art-data-communication-share-7065287637594464257-q2zj/, https://www.youtube.com/watch?v=5zVaFmScKXg
+
+
+ - And her academic work includes a human-computer interaction publication, on AR simulation and robotic telepresence, presented at CHI2025: https://dl.acm.org/doi/10.1145/3706598.3713812
+
 - 👾 My past experiences include:
 
   - Research Intern @ UBC Computer Science, working on human-robot interaction in augmented reality, digital clones, and using tech for social computing. (I was in the multimodal user experience lab, in the HCI & Designing For People Cluster)
